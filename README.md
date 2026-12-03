@@ -2,7 +2,7 @@
 
 # Mihir Barve
 
-### AI Engineer  · LLMs, RAG & Agentic AI · Python, SQL & Machine Learning
+### LLMs, RAG & Agentic AI · Python, SQL & Machine Learning
 
 **MSc Data Analytics · Queen Mary University of London**
 
@@ -30,6 +30,7 @@ I build AI and data systems, then test them until the numbers prove they work. E
 | [Prompt Mutation and LLM Evaluation Framework](#prompt-mutation-and-llm-evaluation-framework) | LLM-as-judge, robustness testing | Prompt score 43.6 → 100 in 2 iterations |
 | [A/B Testing and Experimentation Platform](#ab-testing-and-experimentation-platform) | Statistics, experimentation | False positives 20.7% → ~4% |
 | [Data Pipeline, Regression and Anomaly Detection](#data-pipeline-regression-and-anomaly-detection) | SQL, dbt, BigQuery, BI | 3,303 anomalies in 1.5M+ rows |
+| [UK Online Retail – Sales & Customer Analytics](#uk-online-retail-sales--customer-analytics) | Python, SQL, Power BI, customer analytics | £19.66M revenue analysed across 1M+ transactions |
 | [Failure Prediction with Uncertainty Quantification](#failure-prediction-with-uncertainty-quantification) | Survival models, conformal prediction | Cox PH concordance 0.842 |
 | [Production REST API for Job Application Management](#production-rest-api-for-job-application-management) | Backend engineering, CI/CD | JWT auth, Docker, GitHub Actions |
 
@@ -131,6 +132,24 @@ Anomalies flagged      3,303 (3.0% of volume)
 dbt model              Staging and mart layers with data quality tests
 ```
 `SQL` `BigQuery` `dbt` `Python` `Looker Studio` `Claude API`
+
+
+### UK Online Retail – Sales & Customer Analytics
+**Repo:** [uk-online-retail-customer-analytics](https://github.com/mihir182001/uk-online-retail-customer-analytics)
+
+End-to-end retail analytics on the UCI Online Retail II dataset (1M+ transaction records): Python-based data cleaning, DuckDB SQL business analysis, RFM customer segmentation, cohort retention analysis and three interactive Power BI dashboards covering sales performance, customer behaviour and retention trends.
+
+```
+Revenue analysed        £19.66M
+Cleaned transactions   1,003,451
+Unique invoices         39,533
+Identified customers    5,852
+RFM segments            7 customer groups
+Month 6 retention       21.89% (weighted)
+```
+`Python` `Pandas` `NumPy` `DuckDB` `SQL` `Power BI` `DAX` `RFM Analysis` `Cohort Analysis`
+
+
 
 ### Failure Prediction with Uncertainty Quantification
 **Repo:** [Rolloutguard](https://github.com/mihir182001/Rolloutguard)
